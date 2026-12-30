@@ -1,0 +1,23 @@
+{
+  "name": "caltech-vr",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "node scripts/build-campus.mjs"
+  },
+  "devDependencies": {
+    "geotiff": "^3.0.5",
+    "laz-perf": "^0.0.7",
+    "polygon-clipping": "^0.15.7",
+    "proj4": "^2.23.1",
+    "straight-skeleton": "^3.0.0",
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}

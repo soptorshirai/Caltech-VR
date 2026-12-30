@@ -1,0 +1,28 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #bcd3e6; }
+body { font: 15px/1.45 system-ui, sans-serif; color: #fff; }
+canvas { display: block; touch-action: none; }
+
+/* The overlay never blocks the mouse from reaching the scene. */
+#ui { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
+#ui[hidden], #ui [hidden] { display: none; }
+
+#help, #stats, #credits, #looking-at { position: absolute; margin: 0; background: rgb(16 24 32 / .8); border-radius: 8px; }
+#help { top: 16px; left: 16px; width: 330px; max-width: calc(100vw - 64px); padding: 14px 16px; }
+#help h1 { margin: 0 0 6px; font-size: 18px; }
+#help p { margin: 0 0 10px; }
+#help dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0; }
+#help dt { white-space: nowrap; }
+#help dd { margin: 0; }
+kbd { display: inline-block; min-width: 1em; margin-right: 2px; padding: 0 5px; text-align: center;
+  font: 13px/1.5 ui-monospace, Consolas, monospace; border: 1px solid #8899a6; border-radius: 4px; }
+#stats { top: 16px; right: 16px; padding: 10px 14px; font: 13px/1.5 ui-monospace, Consolas, monospace; }
+#stats.over { background: rgb(140 25 20 / .9); }
+#credits { left: 16px; bottom: 16px; max-width: calc(50vw - 140px); padding: 4px 10px; font-size: 13px; }
+#credits a { color: #a9d4ff; pointer-events: auto; }
+#looking-at { top: 16px; left: 50%; transform: translateX(-50%); padding: 6px 14px; }
+#loading { position: fixed; inset: 0; display: grid; place-items: center; margin: 0; color: #101820; font-size: 20px; }
+#crosshair { position: absolute; top: 50%; left: 50%; width: 6px; height: 6px; margin: -4px;
+  border: 1px solid #0008; border-radius: 50%; background: #fff; }
+.fatal { position: fixed; inset: 0; display: grid; place-items: center; padding: 24px; color: #101820; font-size: 18px; }
+
+@media (max-width: 760px) { #help { top: 150px; } #looking-at { top: auto; bottom: 90px; } }

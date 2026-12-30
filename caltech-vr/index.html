@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Campus VR</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <p id="loading">Loading campus&hellip;</p>
+    <div id="ui">
+      <div id="crosshair" hidden></div>
+      <pre id="stats"></pre>
+      <section id="help">
+        <h1>Campus VR</h1>
+        <p><b>Click the scene</b> to look around with the mouse. <kbd>Esc</kbd> releases it.</p>
+        <dl>
+          <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Walk</dd>
+          <dt><kbd>Shift</kbd></dt><dd>Move faster</dd>
+          <dt><kbd>&uarr;</kbd><kbd>&darr;</kbd><kbd>&larr;</kbd><kbd>&rarr;</kbd></dt><dd>Walk and turn without a mouse</dd>
+          <dt>Drag</dt><dd>Look around without capturing the mouse</dd>
+          <dt><kbd>R</kbd></dt><dd>Back to the start</dd>
+          <dt><kbd>H</kbd> / <kbd>F</kbd></dt><dd>Show or hide help / stats</dd>
+        </dl>
+      </section>
+      <p id="looking-at" hidden></p>
+      <p id="credits">
+        Map: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">&copy; OpenStreetMap contributors</a>.
+        Elevation: USGS. Independent project, not affiliated with Caltech.
+      </p>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
